@@ -3,5 +3,5 @@
   description: Runs cargo test
   entry: cargo test
   language: system
-  types: [rust]
+  types_or: [rust, cargo, cargo-lock]
   pass_filenames: false
